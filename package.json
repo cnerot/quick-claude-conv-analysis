@@ -1,0 +1,11 @@
+{
+  "name": "claude-compare",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compare": "node compare.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.0.0"
+  }
+}
